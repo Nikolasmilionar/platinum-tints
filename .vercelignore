@@ -1,0 +1,10 @@
+# Only the page itself is served: index.html, css/, js/, assets/img/
+assets/raw/
+assets/img/_check-*
+tools/
+screenshots/
+node_modules/
+.playwright-mcp/
+*.md
+package.json
+package-lock.json

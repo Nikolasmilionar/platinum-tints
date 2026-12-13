@@ -1,0 +1,16 @@
+# Originals: unblurred number plates, never leave this machine
+assets/raw/
+
+# Full-size plate check images (local verification only)
+assets/img/_check-*
+
+# Local tooling output
+node_modules/
+screenshots/
+.playwright-mcp/
+.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
